@@ -1,7 +1,7 @@
 .{
     .name = .embed,
     .version = "0.0.0",
-    .fingerprint = 0x50f876262902410b,
+    .fingerprint = 0x47ba05137bcd30af,
     .minimum_zig_version = "0.16.0",
     .dependencies = .{},
     .paths = .{
